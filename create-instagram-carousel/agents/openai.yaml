@@ -1,0 +1,4 @@
+interface:
+  display_name: "Instagram Carousel Creator"
+  short_description: "Создаёт готовые Instagram-карусели с текстом"
+  default_prompt: "Используй $create-instagram-carousel, чтобы по моей теме сначала подготовить весь текст, затем найти внешний референс и создать пять вариантов обложки для моего выбора."
